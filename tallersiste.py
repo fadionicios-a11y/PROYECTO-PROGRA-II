@@ -1,9 +1,9 @@
 # =============================================
-# TALLER MECÁNICO MELGAR
+# TALLER el Inge
 # Sistema Profesional de Gestión v1.0
 # Módulo 1 ///////
 # =============================================
-
+include "clientes.py"
 def login():
     usuario_correcto = "admin"
     password_correcta = "12345"
@@ -74,7 +74,7 @@ def menu_principal():
 
 def main():
     print("=============================================")
-    print("      TALLER MECÁNICO MELGAR")
+    print("      TALLER MECÁNICO el Inge")
     print(" Sistema Profesional de Gestión v1.0")
     print("=============================================")
 
