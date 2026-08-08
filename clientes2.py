@@ -33,5 +33,6 @@ def mostrarCliente():
 
 
 if __name__ == "__main__":
-    registrarCliente()
-    mostrarCliente()
+    registrarCliente();
+    mostrarCliente();
+    beak;
